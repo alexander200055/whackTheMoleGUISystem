@@ -38,18 +38,3 @@ This module handles the active game view.
   * Takes the active `contenitore` frame and the `torna_al_menu` callback function as arguments.
   * Displays a status label (`"Partita in corso!"`) styled in light green (`#a6e3a1`).
   * Renders a **TORNA AL MENU** (Back to Menu) button wired to `torna_al_menu`, allowing seamless navigation back to `main.py`'s menu view.
-
----
-
-## 🚀 How to Run
-
-1. Make sure you have **Python 3** installed (Tkinter comes pre-installed with standard Python distributions).
-2. Clone this repository and navigate to the project folder:
-   ```bash
-   git clone https://github.com
-   cd your-repo-name
-   ```
-3. Run the main script:
-   ```bash
-   python main.py
-   ```
